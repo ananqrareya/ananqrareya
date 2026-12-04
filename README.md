@@ -1,94 +1,44 @@
-<h1 align="center">Hi 👋, I'm Anan Qrareya</h1>
-<h3 align="center">Computer Systems Engineer | PTUK | Backend Developer - Spring Boot & FastAPI</h3>
+# Hi 👋, I'm Anan Qrareya
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ananqrareya&label=Profile%20views&color=0e75b6&style=flat" alt="ananqrareya" />
-  <img src="https://img.shields.io/github/followers/ananqrareya?label=Followers" alt="ananqrareya" />
-</p>
+### Full Stack Software Engineer · Java / Spring Boot · React · PostgreSQL
+R&D Engineer at **[Freightos](https://www.freightos.com)** · Ramallah, Palestine · open to relocating to Saudi Arabia and the Gulf
 
-<img align="right" src="https://user-images.githubusercontent.com/63050133/156676671-d5b2e362-97d4-4404-9447-dd71ddfea82f.gif" width="250px"/>
-
-- 🚀 Recently completed learning **Python with FastAPI**
-- 🎯 Currently focused on sharpening my backend skills and seeking a backend development opportunity
-- 📫 Reach me at: **ananqrareya@gmail.com**
-- ⚡ Fun fact: I enjoy building APIs that are clean, secure, and scalable!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anan%20Qrareya-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anan-qrareya-31213a283/)
+[![Email](https://img.shields.io/badge/Email-ananqrareya%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:ananqrareya@gmail.com)
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About me
 
-I'm a passionate **Computer Systems Engineering** graduate from *Palestine Technical University – Kadoorie*. I specialize in backend development and API design using modern technologies like **Spring Boot** and **FastAPI**. I'm eager to apply my skills in real-world environments and grow as a professional software developer.
+I build and ship production features end to end: requirements, design doc, API contract, backend, frontend, tests and release.
+Most of my day-to-day code lives in private company repositories (Bitbucket). The repos here are personal and learning projects.
 
----
+- 🚢 **Freightos — R&D Engineer (Full Stack)**, Mar 2026 – present
+  Own features on **Shipsta Procure** (freight procurement / tenders) in a large Java/Spring Boot codebase: PostgreSQL schema changes and migrations on a live product, reporting over large datasets, and React + Redux Toolkit + AG Grid on the frontend.
+- 🚩 **Freightos — R&D Engineer Intern**, Oct 2025 – Feb 2026
+  Co-built **Fusion**, our in-house feature flag service (architecture, data model, rules engine, evaluation APIs, Google SSO / OIDC with Spring Security). It went to production, replaced LaunchDarkly, and now serves 12 services.
+- 🧾 **Involink — Junior Backend Developer** (part time), Apr – Aug 2025
+  Node.js / Express / PostgreSQL invoicing and subscriptions, Redis caching, Bull queues, Socket.IO, payment gateway integration.
+- 🐍 **ASAL Technologies — Backend Intern**, Oct 2024 – Feb 2025
+  FastAPI + PostgreSQL services and query tuning.
+- 🤖 I set up my team's AI coding workflow with **Claude Code**, which was adopted team-wide.
 
-## 🎓 Education
+🎓 B.Eng. Computer Engineering, Palestine Technical University – Kadoorie (2020 – 2025)
 
-**Palestine Technical University – Kadoorie**  
-*B.A. in Computer Engineering (Sep 2020 - Jan 2025)*
+## 🛠️ Tech stack
 
-**Key Courses:**  
-- OOP with C++ & Java  
-- Data Structures & Algorithms  
-- Operating Systems  
-- Software Engineering  
-- Database Systems
+**Backend:** Java, Spring Boot, Spring Security, Hibernate / JPA, Node.js, Express, Python, FastAPI, REST, OAuth2 / OIDC / JWT
+**Frontend:** React, Redux Toolkit, React Query, TypeScript, AG Grid, Tailwind CSS
+**Data:** PostgreSQL, MySQL, Redis, Flyway
+**Testing & tools:** JUnit, Mockito, Playwright, Maven, Docker, Git, Jira, Claude Code
 
----
+## 📌 Projects
 
-## 💼 Experience
-
-### 🚀 Backend Development Intern  
-**Asal Technologies** *(Oct 2024 – Feb 2025)*  
-- Built backend services using **FastAPI** and **PostgreSQL**  
-- Designed scalable APIs and optimized data storage  
-- Collaborated using GitHub, applied agile practices, and ensured timely delivery  
-
----
-
-## 📚 Courses
-
-- **Frontend Development** – Knowledge Academy *(Mar 2024 – Aug 2024)*  
-  HTML, CSS, JavaScript, ReactJS  
-- **Spring Boot 3, Spring 6 & Hibernate** – Udemy *(Nov 2023 – Mar 2024)*  
-  RESTful APIs, database integration, backend architecture
-
----
-
-## 🛠️ Technical Skills
-
-**Languages:** Java, Python, C++, JavaScript  
-**Backend:** Spring Boot, FastAPI, Hibernate  
-**Frontend:** ReactJS, Bootstrap, Tailwind CSS  
-**Databases:** MySQL, PostgreSQL  
-**Tools:** Git, GitHub, Postman  
-
----
-
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ananqrareya&theme=tokyonight_duo" alt="ananqrareya" />
-</p>
-<p align="center">
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=ananqrareya&show_icons=true&count_private=true&locale=en&theme=tokyonight&layout=compact" height="230px"/>
-</p>
-
----
-
-## 📬 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/anan-qrareya-31213a283/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=100010930628618" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/alhajj_anan" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-  <a href="https://discord.gg/anan_alhajj" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="30" width="40" />
-  </a>
-</p>
+| Project | What it is | Stack |
+|---|---|---|
+| Restaurant ordering & reservations | Live system: QR table ordering and table bookings | React, Node.js, PostgreSQL |
+| Akdam Group | Live multilingual property site + agent portal | React |
+| [HealthCare](https://github.com/ananqrareya/HealthCare) | Graduation project: healthcare management system | JavaScript |
+| [UserManagementAPI](https://github.com/ananqrareya/UserManagementAPI) | User management REST API | Java, Spring Boot |
+| [SOCAILMEDIA-API-s](https://github.com/ananqrareya/SOCAILMEDIA-API-s) | Social media backend APIs | Java, Spring Boot |
+| [Role-Based CMS](https://github.com/ananqrareya/Role-Based-Content-Management-System-CMS-) | Role-based content management system | Python |
